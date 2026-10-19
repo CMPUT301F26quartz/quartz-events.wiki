@@ -22,8 +22,8 @@ The system supports three main roles: **Entrants, Campsite Owners, and Administr
 ### Part 2 — Project Design
 
 - **[[Product Backlog](https://github.com/CMPUT301F26quartz/quartz/issues)](https://github.com/CMPUT301F26quartz/quartz/issues)**
-- **[[UI Mockups and Storyboards](https://chatgpt.com/g/g-p-6ac6ea69cf288191b584af562db86ba0-cmput-301-project/c/UI-Mockups-and-Storyboards)](UI-Mockups-and-Storyboards)**
-- **[[CRC Cards](https://chatgpt.com/g/g-p-6ac6ea69cf288191b584af562db86ba0-cmput-301-project/c/CRC-Cards)](CRC-Cards)**
+- **[[UI Mockups and Storyboards]**
+- **[[CRC Cards]**
 
 ---
 

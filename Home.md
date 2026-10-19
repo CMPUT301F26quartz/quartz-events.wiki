@@ -21,7 +21,7 @@ The system supports three main roles: **Entrants, Campsite Owners, and Administr
 
 ### Part 2 — Project Design
 
-- **[[Product Backlog](https://github.com/CMPUT301F26quartz/quartz/issues)](https://github.com/CMPUT301F26quartz/quartz/issues)**
+- **[[Product Backlog](https://github.com/CMPUT301F26quartz/quartz-events/issues)]**
 - **[[UI Mockups and Storyboards]**
 - **[[CRC Cards]**
 
@@ -29,4 +29,4 @@ The system supports three main roles: **Entrants, Campsite Owners, and Administr
 
 ## Repository
 
-[[Quartz — GitHub Repository](https://github.com/CMPUT301F26quartz/quartz)](https://github.com/CMPUT301F26quartz/quartz)
+[[Quartz — GitHub Repository](https://github.com/CMPUT301F26quartz/quartz-events)]

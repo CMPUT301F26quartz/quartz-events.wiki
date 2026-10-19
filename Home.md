@@ -1,5 +1,3 @@
-# Quartz
-
 **CMPUT 301 — Fall 2026**  
 University of Alberta
 
@@ -13,17 +11,15 @@ We want a mobile application where people can make reservations at campsites tha
 
 The application uses a **lottery system** to give people a fair chance to reserve campsites without having to constantly refresh a webpage.
 
-The system supports three main roles: **Entrants, Campsite Owners, and Administrators.**
-
 ---
 
 ## Project Documentation
 
-### Part 2 — Project Design
-
-- **[[Product Backlog](https://github.com/CMPUT301F26quartz/quartz-events/issues)]**
-- **[[UI Mockups and Storyboards]**
-- **[[CRC Cards]**
+| Document | Description |
+|---|---|
+| [[Product Backlog](https://github.com/CMPUT301F26quartz/quartz-events/issues)] | User stories, acceptance criteria, story points, and risk levels |
+| [[UI Mockups and Storyboards](https://github.com/CMPUT301F26quartz/quartz-events/wiki/UI-Mockups-and-Storyboards)] | Interface designs and user interaction flows |
+| [[CRC Cards](https://github.com/CMPUT301F26quartz/quartz-events/wiki/CRC-Cards)] | Class responsibilities and collaborators |
 
 ---
 

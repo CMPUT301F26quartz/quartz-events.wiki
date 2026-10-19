@@ -2,36 +2,20 @@
 
 ## UI Mockups
 
-### Entrant
+### Entrant Interfaces
 
-![Entrant UI Mockup](IMAGE_URL)
+*UI mockups to be added.*
 
-### Campsite Owner
+### Owner Interfaces
 
-![Owner UI Mockup](IMAGE_URL)
+*UI mockups to be added.*
 
-### Administrator
+### Admin Interfaces
 
-![Admin UI Mockup](IMAGE_URL)
+*UI mockups to be added.*
 
 ---
 
-## Storyboards
+## Storyboard Sequences
 
-### Entrant Storyboard
-
-**Related User Stories:** TBD
-
-![Entrant Storyboard](IMAGE_URL)
-
-### Campsite Owner Storyboard
-
-**Related User Stories:** TBD
-
-![Owner Storyboard](IMAGE_URL)
-
-### Administrator Storyboard
-
-**Related User Stories:** TBD
-
-![Admin Storyboard](IMAGE_URL)
+*Storyboard sequences will be added below, including UI state transitions and related user story references.*

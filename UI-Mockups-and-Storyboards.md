@@ -53,9 +53,15 @@ The following UI mockups illustrate the administrative functionality of the Quar
 **User Stories:** US 03.06.01, US 03.03.01
 [Your storyboard image]
 
+
 #### 4. Review Activity Logs
+
 **User Stories:** US 03.08.01, US 03.12.01
-[Your storyboard image]
+
+<img width="800" alt="Admin - Review Activity Logs" src="https://github.com/user-attachments/assets/ee858a06-3fd2-40d5-8dc4-21af5476cd13" />
+
+
+
 
 #### 5. Switch Roles
 **User Stories:** US 03.11.01

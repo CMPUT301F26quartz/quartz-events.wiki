@@ -49,9 +49,14 @@ The following UI mockups illustrate the administrative functionality of the Quar
   
 
 
+
 #### 3. Remove Image
+
 **User Stories:** US 03.06.01, US 03.03.01
-[Your storyboard image]
+
+<img width="800" alt="Admin - Remove Image" src="https://github.com/user-attachments/assets/cf7b12c0-ee79-41d5-b7b1-6f4a08264640" />
+
+
 
 
 #### 4. Review Activity Logs

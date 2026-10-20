@@ -38,6 +38,14 @@ The following UI mockups illustrate the administrative functionality of the Quar
 <img width="800" alt="Campsite Owner - Register a Campsite" src="https://github.com/user-attachments/assets/0ebbe069-2d7c-4cf5-8a7f-34940a801ae2" />
 
 
+#### 2. List Campsites Into Lottery
+
+
+**User Stories:** US 02.03.01, US 02.04.01, US 02.04.02, US 02.04.03, US 02.04.04, US 02.04.05, US 02.04.06, US 02.04.07, US 02.05.01
+
+<img width="800" alt="Campsite Owner - List Campsite Into Lottery" src="https://github.com/user-attachments/assets/d7f0c3bb-d0f7-4a92-9fe0-162481a1a3f3" />
+
+
 
 
 ### Admin Storyboards

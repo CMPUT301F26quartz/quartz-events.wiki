@@ -39,8 +39,14 @@ The following UI mockups illustrate the administrative functionality of the Quar
 
 ## Storyboard Sequences
 
+
 ### Entrant Storyboards
-*Entrant storyboards to be added.*
+
+The following storyboard illustrates the entrant's navigation through campsite searching, lottery participation, reservations, cancellations, profile management, and notifications.
+
+<img width="100%" alt="Entrant Storyboards - Quartz Campsite Reservation System" src="https://github.com/user-attachments/assets/93a4d0f4-3fdf-417c-a402-72f056d9cc77" />
+
+
 
 
 ### Campsite Owner Storyboards

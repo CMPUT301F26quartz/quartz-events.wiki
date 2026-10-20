@@ -44,7 +44,11 @@ The following UI mockups illustrate the administrative functionality of the Quar
 
 The following storyboard illustrates the entrant's navigation through campsite searching, lottery participation, reservations, cancellations, profile management, and notifications.
 
-<img width="100%" alt="Entrant Storyboards - Quartz Campsite Reservation System" src="https://github.com/CMPUT301F26quartz/quartz-events/blob/main/doc/Entrant%20storyboard.png?raw=true" />
+[Open full-size image](https://raw.githubusercontent.com/CMPUT301F26quartz/quartz-events/main/doc/Entrant%20storyboard.png)
+
+<a href="https://raw.githubusercontent.com/CMPUT301F26quartz/quartz-events/main/doc/Entrant%20storyboard.png">
+  <img width="100%" alt="Entrant Storyboards - Click to view full size" src="https://raw.githubusercontent.com/CMPUT301F26quartz/quartz-events/main/doc/Entrant%20storyboard.png" />
+</a>
 
 
 

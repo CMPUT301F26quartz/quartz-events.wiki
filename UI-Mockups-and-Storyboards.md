@@ -44,7 +44,10 @@ The following UI mockups illustrate the administrative functionality of the Quar
 
 #### 2. Remove Profile
 **User Stories:** US 03.05.01, US 03.02.01, US 03.07.01
-[Your storyboard image]
+
+<img width="800" alt="Admin - Remove Profile Storyboard" src="https://github.com/user-attachments/assets/93157482-d096-4c9b-aa12-09c72972492d" />
+  
+
 
 #### 3. Remove Image
 **User Stories:** US 03.06.01, US 03.03.01

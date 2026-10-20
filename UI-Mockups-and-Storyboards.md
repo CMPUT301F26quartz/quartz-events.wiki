@@ -1,3 +1,5 @@
+
+
 # UI Mockups and Storyboards
 
 ## UI Mockups
@@ -8,7 +10,7 @@
 
 ### Owner Interfaces
 
-*UI mockups to be added.*
+<img width="6983" height="16152" alt="Quartz_Owner_StoryBoard" src="https://github.com/user-attachments/assets/5e622b3e-ee0c-4931-8c2b-fba18519e245" />
 
 ### Admin Interfaces
 

@@ -10,7 +10,9 @@
 
 ### Owner Interfaces
 
-<img width="6983" height="16152" alt="Quartz_Owner_StoryBoard" src="https://github.com/user-attachments/assets/5e622b3e-ee0c-4931-8c2b-fba18519e245" />
+<img width="558" height="176" alt="image_2026-10-20_161657956" src="https://github.com/user-attachments/assets/6e90ccae-5388-4185-9ae1-bcb461825986" />
+<img width="414" height="1063" alt="image" src="https://github.com/user-attachments/assets/748f91a1-b06e-4852-9641-0411adc87ee3" />
+
 
 ### Admin Interfaces
 

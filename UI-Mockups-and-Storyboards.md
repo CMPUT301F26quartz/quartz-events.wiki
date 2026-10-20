@@ -46,6 +46,14 @@ The following UI mockups illustrate the administrative functionality of the Quar
 <img width="800" alt="Campsite Owner - List Campsite Into Lottery" src="https://github.com/user-attachments/assets/d7f0c3bb-d0f7-4a92-9fe0-162481a1a3f3" />
 
 
+#### 3. View Active Reservations
+
+
+**User Stories:** US 02.03.01, US 02.07.01
+
+<img width="800" alt="Campsite Owner - View Active Reservations" src="https://github.com/user-attachments/assets/b7bb68f6-64e6-4d7d-aa8e-a29d04cef4d0" />
+
+
 
 
 ### Admin Storyboards

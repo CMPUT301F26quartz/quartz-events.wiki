@@ -16,6 +16,9 @@ Open the full-size image links to zoom in and read the details.
 
 ### Entrant Interfaces
 
+The following UI mockups illustrate the entrant functionality of the Quartz campsite reservation system, including campsite searching and filtering, lottery participation, reservations, cancellations, profile management, and notifications.
+
+**User Stories Covered:** US 01.01.01, US 01.01.02, US 01.01.03, US 01.01.04, US 01.01.05, US 01.01.06, US 01.02.01, US 01.02.02, US 01.03.01, US 01.03.02, US 01.04.01, US 01.04.02, US 01.04.03, US 01.05.01, US 01.05.02, US 01.06.01, US 01.06.02, US 01.07.01, US 01.07.02, US 01.07.03, US 01.08.01, US 01.09.01, US 01.10.01, US 01.11.01, US 01.12.01, US 01.13.01.
 
 [Open full-size image](https://github.com/user-attachments/assets/51b28279-cbc0-4b81-8768-6ea4c42a166b)
 
@@ -33,6 +36,8 @@ Open the full-size image links to zoom in and read the details.
 ### Owner Interfaces
 
 The following UI mockups illustrate the campsite owner functionality of the Quartz campsite reservation system, including campsite registration, lottery management, reservations, waitlists, and messaging.
+
+**User Stories Covered:** US 02.01.01, US 02.01.02, US 02.01.03, US 02.01.04, US 02.02.01, US 02.03.01, US 02.04.01, US 02.04.02, US 02.04.03, US 02.04.04, US 02.04.05, US 02.04.06, US 02.04.07, US 02.05.01, US 02.06.01, US 02.07.01, US 02.07.02, US 02.07.03, US 02.08.01, US 02.09.01, US 02.10.01, US 02.10.02, US 02.11.01, US 02.12.01.
 
 [Open full-size image](https://github.com/user-attachments/assets/373215d8-cf9a-4536-b33b-32aeae39cbe8)
 

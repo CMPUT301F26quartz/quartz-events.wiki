@@ -8,5 +8,4 @@ This page contains the CRC (Class-Responsibility-Collaborator) cards for our app
 
 ## Source Files
 
-- [First Draft](https://github.com/CMPUT301F26quartz/quartz-events/blob/main/doc/quartz_CRC_Cards_First_Draft.drawio)
-- [Second Draft](https://github.com/CMPUT301F26quartz/quartz-events/blob/main/doc/quartz_CRC_Cards_Second_Draft.drawio)
+- [drawio file](https://github.com/CMPUT301F26quartz/quartz-events/blob/main/doc/quartz_CRC_Cards_Second_Draft.drawio)

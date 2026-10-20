@@ -61,6 +61,14 @@ The following UI mockups illustrate the administrative functionality of the Quar
 <img width="800" alt="Campsite Owner - View Currently Booked Dates" src="https://github.com/user-attachments/assets/4c5963d6-f77b-423d-b465-dcdf6f981f59" />
 
 
+#### 5. View Past Reservations
+
+**User Stories:** US 02.03.01, US 02.07.01, US 02.07.02
+
+<img width="800" alt="Campsite Owner - View Past Reservations" src="https://github.com/user-attachments/assets/fefd61be-30aa-44e2-8c22-0a7e9d4c4931" />
+
+
+
 
 
 

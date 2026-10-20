@@ -37,7 +37,8 @@ The following UI mockups illustrate the administrative functionality of the Quar
 
 #### 1. Remove Campsite
 **User Stories:** US 03.04.01, US 03.01.01
-[Your storyboard image]
+<img width="2610" height="1404" alt="Admin - Remove Campsite Storyboard" src="https://github.com/user-attachments/assets/c8fb7f5b-c2de-4a53-8352-008912bdc4ef" />
+
 
 #### 2. Remove Profile
 **User Stories:** US 03.05.01, US 03.02.01, US 03.07.01

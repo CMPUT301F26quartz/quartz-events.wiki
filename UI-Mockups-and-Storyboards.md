@@ -25,13 +25,20 @@ The following UI mockups illustrate the administrative functionality of the Quar
 
 ## Storyboard Sequences
 
-## Storyboard Sequences
-
 ### Entrant Storyboards
 *Entrant storyboards to be added.*
 
+
 ### Campsite Owner Storyboards
-*Campsite owner storyboards to be added.*
+
+#### 1. Register a Campsite
+
+**User Stories:** US 02.03.01, US 02.01.01, US 02.01.02
+
+<img width="800" alt="Campsite Owner - Register a Campsite" src="https://github.com/user-attachments/assets/0ebbe069-2d7c-4cf5-8a7f-34940a801ae2" />
+
+
+
 
 ### Admin Storyboards
 

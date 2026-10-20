@@ -25,4 +25,32 @@ The following UI mockups illustrate the administrative functionality of the Quar
 
 ## Storyboard Sequences
 
-*Storyboard sequences will be added below, including UI state transitions and related user story references.*
+## Storyboard Sequences
+
+### Entrant Storyboards
+*Entrant storyboards to be added.*
+
+### Campsite Owner Storyboards
+*Campsite owner storyboards to be added.*
+
+### Admin Storyboards
+
+#### 1. Remove Campsite
+**User Stories:** US 03.04.01, US 03.01.01
+[Your storyboard image]
+
+#### 2. Remove Profile
+**User Stories:** US 03.05.01, US 03.02.01, US 03.07.01
+[Your storyboard image]
+
+#### 3. Remove Image
+**User Stories:** US 03.06.01, US 03.03.01
+[Your storyboard image]
+
+#### 4. Review Activity Logs
+**User Stories:** US 03.08.01, US 03.12.01
+[Your storyboard image]
+
+#### 5. Switch Roles
+**User Stories:** US 03.11.01
+[Your storyboard image]

@@ -83,6 +83,14 @@ The following UI mockups illustrate the administrative functionality of the Quar
 
 
 
+#### 8. Waitlist, Notifications, and Messaging
+
+**User Stories:** US 02.09.01, US 02.10.01, US 02.10.02, US 02.12.01, US 02.08.01
+
+<img width="800" alt="Campsite Owner - Waitlist, Notifications, and Messaging" src="https://github.com/user-attachments/assets/1554afa6-4924-468a-9a14-5f631b9a474a" />
+
+
+
 
 
 

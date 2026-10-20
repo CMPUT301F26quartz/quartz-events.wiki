@@ -1,8 +1,3 @@
-**CMPUT 301 — Fall 2026**  
-University of Alberta
-
----
-
 ## Project Overview
 
 ### Campsite Reservation System Application

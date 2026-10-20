@@ -6,7 +6,11 @@
 
 ### Entrant Interfaces
 
-*UI mockups to be added.*
+#### 1. Applying for a Campsite
+
+User Stories Covered: US 01.06.01 - 01.07.02
+
+<img width="589" height="214" alt="image" src="https://github.com/user-attachments/assets/dd62aeb0-5922-422e-b75f-64cde1acbdc1" />
 
 
 ### Owner Interfaces

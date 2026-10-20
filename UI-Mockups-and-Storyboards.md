@@ -68,6 +68,9 @@ The following UI mockups illustrate the administrative functionality of the Quar
 
 
 
+
 #### 5. Switch Roles
+
 **User Stories:** US 03.11.01
-[Your storyboard image]
+
+<img width="800" alt="Admin - Switch Roles" src="https://github.com/user-attachments/assets/51f2faf9-9704-4e77-9f83-dd281fe5986d" />

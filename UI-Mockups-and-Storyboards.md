@@ -8,9 +8,16 @@
 
 *UI mockups to be added.*
 
+
 ### Owner Interfaces
 
-*UI mockups to be added.*
+The following UI mockups illustrate the campsite owner functionality of the Quartz campsite reservation system, including campsite registration, lottery management, reservations, waitlists, and messaging.
+
+**Campsite Owner UI Mockups:**
+
+<img width="100%" alt="Campsite Owner - UI Mockups" src="https://github.com/user-attachments/assets/373215d8-cf9a-4536-b33b-32aeae39cbe8" />
+
+
 
 ### Admin Interfaces
 

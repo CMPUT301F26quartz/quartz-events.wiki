@@ -75,6 +75,15 @@ The following UI mockups illustrate the administrative functionality of the Quar
 <img width="800" alt="Campsite Owner - View Cancelled Reservations" src="https://github.com/user-attachments/assets/17c15381-aa2c-4d20-862b-9e1cf1c3c043" />
 
 
+#### 7. Accept/Reject Reservation Requests
+
+**User Stories:** US 02.03.01, US 02.07.01, US 02.08.01
+
+<img width="800" alt="Campsite Owner - Accept/Reject Reservation Requests" src="https://github.com/user-attachments/assets/e178f24e-3244-474f-9dde-317cfa5d5125" />
+
+
+
+
 
 
 

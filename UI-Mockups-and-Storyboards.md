@@ -27,7 +27,7 @@ The following UI mockups illustrate the entrant functionality of the Quartz camp
 
 [Open full-size image](https://github.com/user-attachments/assets/dd62aeb0-5922-422e-b75f-64cde1acbdc1)
 
-<img width="100%" alt="Entrant - US 01.06.01 to 01.07.02" src="https://github.com/user-attachments/assets/dd62aeb0-5922-422e-b75f-64cde1acbdc1" />
+<img width="589" alt="Entrant - US 01.06.01 to 01.07.02" src="https://github.com/user-attachments/assets/dd62aeb0-5922-422e-b75f-64cde1acbdc1" />
 
 
 [Open full-size image](https://github.com/user-attachments/assets/903fb6d7-8793-4d7f-85ee-53ae51d04689)

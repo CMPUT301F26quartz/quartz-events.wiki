@@ -16,13 +16,11 @@ Open the full-size image links to zoom in and read the details.
 
 ### Entrant Interfaces
 
-#### 1. Applying for a Campsite
 
 [Open full-size image](https://github.com/user-attachments/assets/51b28279-cbc0-4b81-8768-6ea4c42a166b)
 
 <img width="100%" alt="Entrant - Applying for a Campsite" src="https://github.com/user-attachments/assets/51b28279-cbc0-4b81-8768-6ea4c42a166b" />
 
-**User Stories Covered:** US 01.06.01 - 01.07.02
 
 [Open full-size image](https://github.com/user-attachments/assets/dd62aeb0-5922-422e-b75f-64cde1acbdc1)
 

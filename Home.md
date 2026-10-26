@@ -21,3 +21,7 @@ The application uses a **lottery system** to give people a fair chance to reserv
 ## Repository
 
 [[Quartz — GitHub Repository](https://github.com/CMPUT301F26quartz/quartz-events)]
+
+## Project Problem Description
+
+[[Project Problem Description](https://ualberta-cmput301.github.io/projects/project_problem_descr.html)]

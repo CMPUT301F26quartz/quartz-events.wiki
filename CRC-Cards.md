@@ -4,7 +4,7 @@ This page contains the CRC (Class-Responsibility-Collaborator) cards for our app
 
 ## CRC Card Diagram
 
-![Quartz CRC Cards](https://raw.githubusercontent.com/CMPUT301F26quartz/quartz-events/main/doc/quartz_CRC_Cards.png)
+![Quartz CRC Cards](https://raw.githubusercontent.com/CMPUT301F26quartz/quartz-events/main/doc/Quartz_CRC_Cards_Updated.drawio.png)
 
 ## Source File
 

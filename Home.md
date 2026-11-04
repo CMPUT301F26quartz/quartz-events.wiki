@@ -25,3 +25,7 @@ The application uses a **lottery system** to give people a fair chance to reserv
 ## Project Problem Description
 
 [[Project Problem Description](https://ualberta-cmput301.github.io/projects/project_problem_descr.html)]
+
+## Meeting document
+
+[[Link](https://docs.google.com/document/d/1UJuz8WaulPLbIOGRhpUbkSaDHPmZ5qMXjTdYS5nQTJM)]

@@ -154,6 +154,16 @@ The following storyboard illustrates the entrant's navigation through campsite s
 
 ### Admin Storyboards
 
+#### Updated Admin Storyboards
+
+[Open full-size image](https://github.com/user-attachments/assets/438c86e1-93c1-418a-a65e-176f004b2e3a)
+
+<img width="100%" alt="Admin - Updated Storyboard" src="https://github.com/user-attachments/assets/438c86e1-93c1-418a-a65e-176f004b2e3a" />
+
+[Back to navigation](#navigation)
+
+
+
 #### 1. Remove Campsite
 
 **User Stories:** US 03.04.01, US 03.01.01

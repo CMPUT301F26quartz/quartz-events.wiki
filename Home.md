@@ -15,6 +15,7 @@ The application uses a **lottery system** to give people a fair chance to reserv
 | [[Product Backlog](https://github.com/CMPUT301F26quartz/quartz-events/wiki/Product-Backlog)] | User stories, acceptance criteria, story points, and risk levels |
 | [[UI Mockups and Storyboards](https://github.com/CMPUT301F26quartz/quartz-events/wiki/UI-Mockups-and-Storyboards)] | Interface designs and user interaction flows |
 | [[CRC Cards](https://github.com/CMPUT301F26quartz/quartz-events/wiki/CRC-Cards)] | Class responsibilities and collaborators |
+| [[UML Class Diagram](UML-Class-Diagram)] | Object-oriented design showing classes, attributes, methods, and relationships |
 
 ---
 

@@ -29,6 +29,6 @@ The application uses a **lottery system** to give people a fair chance to reserv
 
 ## Meeting document
 
-[[View meeting notes (PDF)](https://github.com/CMPUT301F26quartz/quartz-events/blob/main/Quartz.Meeting.Notes.pdf)]
+[[View meeting notes (PDF)](https://github.com/CMPUT301F26quartz/quartz-events/blob/main/doc/Quartz.Meeting.Notes.pdf)]
 
 [[Open in Google Docs](https://docs.google.com/document/d/1UJuz8WaulPLbIOGRhpUbkSaDHPmZ5qMXjTdYS5nQTJM/edit)]

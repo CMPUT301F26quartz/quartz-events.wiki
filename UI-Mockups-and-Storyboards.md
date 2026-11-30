@@ -84,6 +84,18 @@ The following storyboard illustrates the entrant's navigation through campsite s
 
 ### Campsite Owner Storyboards
 
+#### Final Version
+
+[Open full-size image](https://raw.githubusercontent.com/CMPUT301F26quartz/quartz-events/main/doc/Final%20Owner%20Storyboard.png)
+
+<a href="https://raw.githubusercontent.com/CMPUT301F26quartz/quartz-events/main/doc/Final%20Owner%20Storyboard.png">
+  <img width="600" alt="Final Campsite Owner Storyboard" src="https://raw.githubusercontent.com/CMPUT301F26quartz/quartz-events/main/doc/Final%20Owner%20Storyboard.png" />
+</a>
+
+---
+
+### Campsite Owner Storyboards (Old Version)
+
 #### 1. Register a Campsite
 
 **User Stories:** US 02.03.01, US 02.01.01, US 02.01.02

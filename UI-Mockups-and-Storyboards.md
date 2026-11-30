@@ -24,10 +24,10 @@ The following UI mockups illustrate the entrant functionality of the Quartz camp
 
 <img width="100%" alt="Entrant - Applying for a Campsite" src="https://github.com/user-attachments/assets/51b28279-cbc0-4b81-8768-6ea4c42a166b" />
 
+[Open full-size image](https://github.com/user-attachments/assets/6c01591b-cfbe-4d43-96b2-835ac6a9964e)
 
-[Open full-size image](https://github.com/user-attachments/assets/ec80d54b-e989-4c8c-b798-22a3f1a82ba9)
+![Final UI Mockups - Reservations](https://github.com/user-attachments/assets/6c01591b-cfbe-4d43-96b2-835ac6a9964e)
 
-<img width="100%" alt="Princess - US 01.06.01 to US 01.07.02" src="https://github.com/user-attachments/assets/ec80d54b-e989-4c8c-b798-22a3f1a82ba9" />
 
 
 [Open full-size image](https://github.com/user-attachments/assets/903fb6d7-8793-4d7f-85ee-53ae51d04689)

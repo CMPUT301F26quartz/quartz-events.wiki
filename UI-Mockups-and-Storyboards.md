@@ -166,11 +166,23 @@ The following storyboard illustrates the entrant's navigation through campsite s
 
 ### Admin Storyboards
 
-#### Updated Admin Storyboards
+#### Final Version
+
+[Open full-size image](https://raw.githubusercontent.com/CMPUT301F26quartz/quartz-events/main/doc/final_admin_storyboard.png)
+
+<a href="https://raw.githubusercontent.com/CMPUT301F26quartz/quartz-events/main/doc/final_admin_storyboard.png">
+  <img width="600" alt="Final Admin Storyboard" src="https://raw.githubusercontent.com/CMPUT301F26quartz/quartz-events/main/doc/final_admin_storyboard.png" />
+</a>
+
+[Back to navigation](#navigation)
+
+---
+
+#### Updated Admin Storyboards (Previous Version)
 
 [Open full-size image](https://github.com/user-attachments/assets/438c86e1-93c1-418a-a65e-176f004b2e3a)
 
-<img width="100%" alt="Admin - Updated Storyboard" src="https://github.com/user-attachments/assets/438c86e1-93c1-418a-a65e-176f004b2e3a" />
+<img width="100%" alt="Admin Storyboard – Previous Version" src="https://github.com/user-attachments/assets/438c86e1-93c1-418a-a65e-176f004b2e3a" />
 
 [Back to navigation](#navigation)
 
